@@ -14,7 +14,7 @@ namespace GitHubTest
         }
         public void NotMain()
         {
-            Console.WriteLine("HGoodnye github");
+            Console.WriteLine("HGoodnye world");
         }
     }
 }
