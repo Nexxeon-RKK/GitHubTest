@@ -12,5 +12,9 @@ namespace GitHubTest
         {
             Console.WriteLine("Hello github");
         }
+        public void NotMain()
+        {
+            Console.WriteLine("HGoodnye github");
+        }
     }
 }
